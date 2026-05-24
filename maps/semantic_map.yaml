@@ -1,0 +1,24 @@
+map:
+  frame_id: map
+  resolution: 0.02
+  width: 200
+  height: 200
+  origin:
+  - 0.0
+  - 0.0
+  - 0.0
+  image: /home/yangxuan/ros_map_test/maps/arena.pgm
+task_points: []
+zones:
+- name: B-start
+  type: start_area
+  polygon:
+  - - 0.023
+    - 3.382
+  - - 0.656
+    - 3.382
+  - - 0.656
+    - 3.982
+  - - 0.023
+    - 3.982
+routes: []
